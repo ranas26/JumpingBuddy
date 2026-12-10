@@ -1,2 +1,0 @@
-# JumpingBuddy
-Link de Descarga
